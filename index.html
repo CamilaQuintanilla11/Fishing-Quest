@@ -9,19 +9,35 @@
 </head>
 <body>
 
-    <main>
-        <h1>FISHING QUEST</h1>
-        <p>hola eric, vamos a pescar.</p>
-
-        <div class="game-scene">
+    <main class="game-caja">
+        <div class="game-scene" id="game-scene">
             <img class="river-map" src="assets/ambiente/fishingquest.png">
+            <svg class="fishing-line" viewBox="0 0 320 180">
+                <line
+                    x1="235"
+                    y1="93"
+                    x2="231"
+                    y2="91.5"
+                    stroke="#263b32"
+                    stroke-width="0.45"
+                />
+            </svg>
 
             <img class="eric" src="assets/personajes/eric.png" alt="Eric, the fisherman">
             <img class="rod" src="assets/caña/rod.png" alt="caña de pescar">
             <img class="fly" src="assets/caña/fishing-fly.png" alt="mosca de pescar">
-
             <div class="ripple"></div>
+            <div class="dialogue hidden" id="dialogue" aria-live="polite">
+                <p id="dialogueText"></p>
+            </div>
         </div>
+        <section class="intro-screen">
+            <div class="intro-c">
+                <h1>ERIC'S FISHING QUEST</h1>
+                <p>welcome girly, vamos a pescar</p>
+                <button id="start-btn">let's fish</button>
+            </div>
+        </section>
     </main>
 
 </body>
