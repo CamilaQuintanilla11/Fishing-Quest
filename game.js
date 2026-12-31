@@ -267,7 +267,7 @@ pescadoBtn.addEventListener("click", (evento) => {
         pescadoCard.classList.remove("hidden");
     }, 1500);
 })
-
+let coolCounter = 0;
 continuarBtn.addEventListener("click", (evento) => {
     evento.stopPropagation();
 
@@ -279,8 +279,9 @@ continuarBtn.addEventListener("click", (evento) => {
 
     estado = "ready";
 
-    if (pecesDescubiertos.size === peces.length) {
+    if (pecesDescubiertos.size === peces.length && coolCounter === 0) {
         typeMessage("descubriste los 9 peces, wooo!", 160, 35,3500);
+        coolCounter += 1;
     } 
     else {
         typeMessage("ready for another cast!",160, 35, 1500);
