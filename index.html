@@ -30,6 +30,19 @@
             <div class="dialogue hidden" id="dialogue" aria-live="polite">
                 <p id="dialogueText"></p>
             </div>
+            <button id="pescar-btn" class="hidden pescar-btn">REEL IN</button>
+            <section id="pescado-card" class="hidden pescado-card">
+                <p class="pescado-label">ATRAPASTE UN PESCADO</p>
+                <img id="pescado-atrapado" class="pescado-atrapado" src="" alt="pescado atrapado">
+                <h2 id="pescado-nombre"></h2>
+                <p id="pescado-fact"></p>
+                <button id="continue-btn">CONTINÚA PESCANDO</button>
+            </section>
+            <div class="pescado-counter">
+                <span>Counter</span>
+                <strong id="pescado-number">0</strong>
+                <span>/ 9</span>
+            </div>
         </div>
         <section class="intro-screen">
             <div class="intro-c">
@@ -38,7 +51,12 @@
                 <button id="start-btn">let's fish</button>
             </div>
         </section>
+        <div class="rotate-message">
+            <div class="rotate-content">
+                <h2>gitl turn your phone sideways!</h2>
+            </div>
+        </div>
     </main>
-
+    <audio id="backgroundMusic" src="assets/audio/fishing.mp3" loop></audio>
 </body>
 </html>
