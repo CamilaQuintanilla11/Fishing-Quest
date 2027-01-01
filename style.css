@@ -404,3 +404,24 @@ p {
         font-size: 12px;
     }
 }
+.dialogue.celebration {
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+
+    width: max-content;
+    max-width: 85%;
+    padding: 25px 30px;
+
+    border: 4px solid #d6c99c;
+    box-shadow: 5px 5px 0 #172c2a;
+}
+
+.dialogue.celebration p {
+    font-size: clamp(16px, 3vw, 26px);
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+.dialogue.celebration::after {
+    display: none;
+}

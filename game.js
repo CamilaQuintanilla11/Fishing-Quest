@@ -148,6 +148,7 @@ function typeMessage(mensaje, x, y, duracion=1800) {
   dialogo.style.bottom = "auto";
   dialogo.style.transform = "translate(-50%, -110%)";
   dialogoTexto.textContent = mensaje;
+  dialogo.classList.remove("celebration");
   dialogo.classList.remove("hidden");
   clearTimeout(temporizador);
   temporizador = setTimeout (() => {
@@ -280,7 +281,8 @@ continuarBtn.addEventListener("click", (evento) => {
     estado = "ready";
 
     if (pecesDescubiertos.size === peces.length && coolCounter === 0) {
-        typeMessage("descubriste los 9 peces, wooo!", 160, 35,3500);
+        typeMessage("descubriste los 9 peces, wooo!", 160, 90, 4000);
+        dialogo.classList.add("celebration");
         coolCounter += 1;
     } 
     else {
